@@ -33,7 +33,7 @@ Um exemplo completo de auditoria está em
 
 **Claude Code** (todos os projetos):
 ```bash
-git clone https://github.com/estrategistaemgrowth-hub/skill-auditoria-copy-epsaar.git
+git clone https://github.com/estrategistaemgrowth/skill-auditoria-copy-epsaar.git
 cp -r skill-auditoria-copy-epsaar/auditoria-copy-epsaar ~/.claude/skills/
 ```
 
@@ -86,7 +86,7 @@ trabalhar no seu time, é isso que eu faço:
 - LinkedIn: [linkedin.com/in/estrategistaemgrowth](https://www.linkedin.com/in/estrategistaemgrowth)
 - Instagram: [@estrategistaemgrowth](https://www.instagram.com/estrategistaemgrowth/)
 
-Também do mesmo autor: [Caçador de Cases](https://github.com/estrategistaemgrowth-hub/cacador-de-cases),
+Também do mesmo autor: [Caçador de Cases](https://github.com/estrategistaemgrowth/cacador-de-cases),
 dois agentes que transformam notícia do dia em post de LinkedIn e carrossel de
 Instagram, para qualquer nicho.
 
